@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+ENV/
+
+# Secrets & local runtime data (never commit)
+.env
+.env.*
+.env copy
+config.ini
+**/config.ini
+credentials.txt
+cursor_accounts.txt
+cursor_tokens.txt
+temp_account_info.txt
+*.log
+*.db
+*.sqlite3
+
+# Shop / browser session cache
+shop-browser/
+
+# Build
+build/
+dist/
+*.spec2
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Local probes / temp
+_probe_otp.py
