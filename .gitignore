@@ -26,6 +26,8 @@ shop-browser/
 # Build
 build/
 dist/
+dist_new/
+*.exe
 *.spec2
 
 # IDE / OS
